@@ -6,12 +6,12 @@ Briefly, Data Warehousing(DW) is an colection of tecnologies for support decisio
 # 2.  Tools
 The figure above show by step how DW is runned. In list below, it's possible see explanation about any tool:
 
-# 2.1 Pentaho Plataform
+## 2.1 Pentaho Plataform
 This is responsible to manage view, search of OLAP data and make transformations, through of Pentaho BI-server and Pentaho Data Integration. They are open source tools, and repository can be found in [here](https://github.com/pentaho/pentaho-platform).
 
-# 2.2 Data Warehouse
+## 2.2 Data Warehouse
 In this case is used Mysql, but this can be changed easily
 
-# 2.3 Font of data
+## 2.3 Font of data
 
 All metrics is extracted by analizo, see your page in [link](https://github.com/analizo/analizo).
