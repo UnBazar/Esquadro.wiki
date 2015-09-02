@@ -14,4 +14,4 @@ In this case is used Mysql, but this can be changed easily
 
 ## 2.3 Font of data
 
-All metrics is extracted by analizo, see your page in [link](https://github.com/analizo/analizo).
+All metrics are extracted by analizo, see your page in [link](https://github.com/analizo/analizo).
