@@ -13,7 +13,7 @@ This is responsible to manage view, search of OLAP data and make transformations
 In this case is used Mysql, but this can be changed easily
 
 ## 2.3 Font of data
-
 All metrics are extracted by analizo, see your page in [link](https://github.com/analizo/analizo).
 
-# 3. About metrics
+### 2.3.1 About metrics
+To see all metrics supported, uses ```analizo metrics -l ```
